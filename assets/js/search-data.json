@@ -2,8 +2,8 @@
   
     
         "post0": {
-            "title": "Bienvenida",
-            "content": "Este es el primer post de la página. Aquí voy a publicar notas sobre econometría, datos y economía costarricense. . Las fórmulas se escriben con LaTeX, por ejemplo $ Delta y_t = alpha beta’ y_{t-1} + varepsilon_t$. . Para escribir un post nuevo: . En Markdown: creá un archivo _posts/AAAA-MM-DD-titulo.md con un encabezado como el de este archivo. | Como notebook: poné un .ipynb en _notebooks/ con el nombre AAAA-MM-DD-titulo.ipynb. Hay una plantilla en _templates/. | .",
+            "title": "Welcome",
+            "content": "Welcome! This is where I’ll share notes on econometrics, data science and the Costa Rican economy. . Posts coming soon. .",
             "url": "https://rojasm22.github.io/general/2026/11/20/bienvenida.html",
             "relUrl": "/general/2026/11/20/bienvenida.html",
             "date": " • Nov 20, 2026"
